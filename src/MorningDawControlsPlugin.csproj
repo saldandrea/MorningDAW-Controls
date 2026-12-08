@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Loupedeck.MorningDawControlsPlugin</RootNamespace>
+    <DefaultItemExcludes>$(DefaultItemExcludes);package/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(LogiApiPath)' == ''">
+    <PackageReference Include="LogiPluginApi" Version="6.4.2.3567" ExcludeAssets="runtime;native" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(LogiApiPath)' != ''">
+    <Reference Include="PluginApi" HintPath="$(LogiApiPath)" Private="false" />
+  </ItemGroup>
+</Project>

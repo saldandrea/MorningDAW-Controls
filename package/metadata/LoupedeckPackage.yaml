@@ -1,0 +1,15 @@
+type: plugin4
+name: MorningDawControls
+displayName: MorningDAW Controls
+description: Transport, Ansichten und Timeline-Navigation für MorningDAW auf macOS.
+pluginFileName: MorningDawControlsPlugin.dll
+version: 1.9
+author: MorningDAW Controls
+icon256x256: Icon256x256.png
+pluginFolderMac: bin
+supportedDevices:
+  - LoupedeckCtFamily
+pluginCapabilities:
+  - HasApplication
+  - ActivatesApplication
+minimumLoupedeckVersion: 6.4
